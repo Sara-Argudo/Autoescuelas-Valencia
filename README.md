@@ -1,74 +1,74 @@
-<body>
+<div align="center">
 
-<h1>📘 Sistema de Reserva de Prácticas para Autoescuela</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Autoescuelas Valencia · Driving Lesson Booking System">
+</picture>
 
-<p>
-    Plataforma web desarrollada con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong> que permite a los alumnos 
-    gestionar y reservar sus prácticas de conducción de forma rápida, intuitiva y organizada.
-</p>
+<p><em>Simplifying the road to learning.</em></p>
 
-<hr>
+![Frontend](https://img.shields.io/badge/Frontend-365B6D?style=flat-square) ![Responsive](https://img.shields.io/badge/Responsive-365B6D?style=flat-square) ![Web_Application](https://img.shields.io/badge/Web_Application-365B6D?style=flat-square)
 
-<h2>🚗 Descripción del Proyecto</h2>
-<p>
-    Este sistema ofrece una interfaz clara y moderna donde los alumnos pueden consultar horarios disponibles, 
-    seleccionar fechas y confirmar sus reservas. Está diseñado para ser totalmente responsive y adaptable a 
-    distintos dispositivos.
-</p>
+</div>
 
-<hr>
+---
 
-<h2>🛠️ Tecnologías Utilizadas</h2>
-<ul>
-    <li><strong>HTML5</strong> — Estructura del contenido</li>
-    <li><strong>CSS3</strong> — Estilos, diseño y maquetación</li>
-    <li><strong>JavaScript</strong> — Lógica de interacción y gestión dinámica de reservas</li>
-</ul>
+## 01 / Sobre el proyecto
 
-<hr>
+Plataforma web para gestionar y reservar prácticas de conducción de forma rápida, intuitiva y organizada.
 
-<h2>✨ Funcionalidades Principales</h2>
-<ul>
-    <li>Calendario interactivo para seleccionar prácticas</li>
-    <li>Visualización de horarios disponibles</li>
-    <li>Confirmación de reserva con validación</li>
-    <li>Interfaz responsive para móviles, tablets y ordenadores</li>
-    <li>Gestión de datos mediante <em>localStorage</em> (según implementación)</li>
-</ul>
+---
 
-<hr>
+## 02 / Tech Stack
 
-<h2>📂 Estructura del Proyecto</h2>
+<div align="center">
 
-<pre>
-📂 proyecto-web
-├── 📄 index.html
-├── 📄 styles.css
-├── 📄 script.js
-├── 📂 assets (opcional, para imágenes u otros recursos)
-</pre>
+![HTML5](https://img.shields.io/badge/HTML5-365B6D?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-365B6D?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-365B6D?style=flat-square&logo=javascript&logoColor=white)
 
-<hr>
+</div>
 
-<h2>🚀 Cómo Ejecutarlo</h2>
-<ol>
-    <li>Clona o descarga este repositorio.</li>
-    <li>Abre el archivo <strong>index.html</strong> en tu navegador.</li>
-    <li>Explora el calendario y realiza reservas.</li>
-</ol>
+---
 
-<hr>
+## 03 / Funcionalidades
 
-<h2>📌 Próximas Mejoras</h2>
-<ul>
-    <li>Integración con base de datos real</li>
-    <li>Sistema de login para alumnos e instructores</li>
-    <li>Panel de administración para gestionar horarios</li>
-    <li>Notificaciones por correo electrónico</li>
-</ul>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/features-dark.svg">
+  <img src="assets/features-light.svg" width="100%" alt="Calendario interactivo · Consulta de horarios · Gestión de reservas con validación · Diseño responsive">
+</picture>
 
-<hr>
+---
 
-<h2>👩‍💻 Autora</h2>
-<p>
-    Proyecto desarrollado por Sara Argudo Medina
+## 04 / Cómo ejecutarlo
+
+Clona el repositorio y abre `index.html` en tu navegador. No requiere dependencias adicionales.
+
+---
+
+## 05 / Próximas mejoras
+
+- [ ] Integración con base de datos
+- [ ] Autenticación de usuarios
+- [ ] Panel de administración
+- [ ] Notificaciones por correo
+
+---
+
+## 06 / Autora
+
+<a href="https://github.com/Sara-Argudo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/author-dark.svg">
+  <img src="assets/author-light.svg" width="100%" alt="Sara Argudo Medina · Frontend Development · @Sara-Argudo">
+</picture>
+</a>
+
+<div align="center">
+
+<p><em>Designed with purpose. Built for simplicity.</em></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="">
+</picture>
+
+</div>
